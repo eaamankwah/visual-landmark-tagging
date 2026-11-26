@@ -207,7 +207,7 @@ flowchart TD
 conda create --name landmarks -y python=3.10
 conda activate landmarks
 
-cd proj
+cd visual-landmark-tagging
 pip install -r requirements.txt
 pip install jupyterlab
 
@@ -221,16 +221,9 @@ python -c "import torch; print(torch.cuda.is_available())"
 
 Run the notebooks in order:
 
-1. **`Project_Landmarks_Part1_CNNfromScratch__starter.ipynb`**
-   Explore the data, build `MyModel` from scratch, tune hyperparameters against validation performance (see [Experiment Tracking](#-experiment-tracking)), evaluate once on the test set, and export to TorchScript.
-   *Target: ≥50% test accuracy (stand-out: >60%).*
-
-2. **`Project_Landmarks_Part2_TransferLearning__starter.ipynb`**
-   Load a pretrained ResNet18, freeze the backbone, train a new classification head, evaluate, and export.
-   *Target: ≥60% test accuracy (stand-out: >80%).*
-
-3. **`Project_Landmarks_Part3_App__starter.ipynb`**
-   Interactive upload-and-classify widget, a non-interactive reproducible test-image cell, the image-retrieval stand-out demo, and a discussion of additional use cases.
+• **Project_Landmarks_Part1_CNNfromScratch.ipynb** — CNN building and experiment tracking (Target: ≥50% accuracy).
+• **Project_Landmarks_Part2_TransferLearning.ipynb** — Pretrained ResNet18 transfer learning (Target: ≥60% accuracy).
+• **Project_Landmarks_Part3_App.ipynb** — Interactive classification widget and app deployment instructions (voila app.ipynb --show_tracebacks=True)
 
 Then, to run the deployable app locally:
 
