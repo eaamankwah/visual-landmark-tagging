@@ -221,9 +221,11 @@ python -c "import torch; print(torch.cuda.is_available())"
 
 Run the notebooks in order:
 
-• **Project_Landmarks_Part1_CNNfromScratch.ipynb** — CNN building and experiment tracking (Target: ≥50% accuracy).
-• **Project_Landmarks_Part2_TransferLearning.ipynb** — Pretrained ResNet18 transfer learning (Target: ≥60% accuracy).
-• **Project_Landmarks_Part3_App.ipynb** — Interactive classification widget and app deployment instructions (voila app.ipynb --show_tracebacks=True)
+1. **`Project_Landmarks_Part1_CNNfromScratch.ipynb`** — CNN building and experiment tracking (Target: ≥50% accuracy).
+   
+2. **`Project_Landmarks_Part2_TransferLearning.ipynb`** — Pretrained ResNet18 transfer learning (Target: ≥60% accuracy).
+   
+3. **`Project_Landmarks_Part3_App.ipynb`** — Interactive classification widget and app deployment instructions (voila app.ipynb --show_tracebacks=True)
 
 Then, to run the deployable app locally:
 
