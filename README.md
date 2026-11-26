@@ -26,7 +26,7 @@ The project follows the complete applied machine learning lifecycle:
 3. **Disciplined experimentation** — validation-driven hyperparameter tuning, with the test set touched only once
 4. **Deployment** — the winning model shipped as **Landmark Snap**, a styled, publicly deployable web app served with [Voilà](https://voila.readthedocs.io/) and hosted on [Heroku](https://www.heroku.com/)
 
-A full write-up of the methodology, results framing, business value, and limitations is available in [`Landmark_Classification_Project_Report.docx`](#-full-project-report).
+A full write-up of the methodology, results framing, business value, and limitations is available in [Landmark Classification Report](./Landmark_Classification_Project_Report.pdf).
 
 ---
 
@@ -321,7 +321,7 @@ Each notebook also runs these tests inline as part of its workflow, so a broken 
 - **CPU-only deployment** — appropriate for interactive, single-image latency, but not optimized for high-throughput batch inference.
 - **Retrieval gallery scale** — the image-retrieval stand-out searches a small, randomly sampled gallery for latency reasons, not a full, indexed collection.
 
-A more complete discussion is in the [full project report](#-full-project-report).
+A more complete discussion is in the [Landmark Classification Report](./Landmark_Classification_Project_Report.pdf)
 
 ---
 
