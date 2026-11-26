@@ -68,33 +68,18 @@ A full write-up of the methodology, results framing, business value, and limitat
 
 ## Project Structure
 
-```
-proj/
-├── Project_Landmarks_Part1_CNNfromScratch__starter.ipynb   # Build & train the from-scratch CNN
-├── Project_Landmarks_Part2_TransferLearning__starter.ipynb # Build & train the ResNet18 transfer model
-├── Project_Landmarks_Part3_App__starter.ipynb               # Interactive exploration + stand-out demos
-│
-├── src/                          # Core, importable, pytest-covered package
-│   ├── data.py                   #   get_data_loaders(), visualize_one_batch()
-│   ├── model.py                  #   MyModel — CNN from scratch + get_features() for retrieval
-│   ├── optimization.py           #   get_loss(), get_optimizer()
-│   ├── train.py                  #   train_one_epoch(), valid_one_epoch(), optimize(), one_epoch_test()
-│   ├── transfer.py                #   get_model_transfer_learning() — frozen ResNet18 + new head
-│   ├── predictor.py               #   Predictor — TorchScript-exportable inference wrapper
-│   └── helpers.py                 #   Dataset download, mean/std computation, misc utilities
-│
-├── heroku_app/                    # Standalone, deployable "Landmark Snap" application
-│   ├── app.ipynb                  #   Styled Voilà app (upload + URL-based classification)
-│   ├── requirements.txt           #   CPU-only PyTorch + Voilà + ipywidgets
-│   ├── Procfile                   #   Heroku process definition
-│   ├── .python-version            #   Pinned Python runtime for Heroku's buildpack
-│   ├── checkpoints/                #   (you add your exported .pt model here before deploying)
-│   └── README.md                  #   Deployment-specific walkthrough & troubleshooting
-│
-├── static_images/                 # Icons and sample images used inside the notebooks
-├── requirements.txt                # Training-environment dependencies
-├── pytest.ini                      # Test discovery configuration
-└── landmark_classification_project_report.docx   # Full written project report
+```text
+visual-landmark-tagging/
+├── Project_Landmarks_Part1_CNNfromScratch.ipynb    # From-scratch CNN build & training
+├── Project_Landmarks_Part2_TransferLearning.ipynb  # ResNet18 transfer model build & training
+├── Project_Landmarks_Part3_App.ipynb               # Interactive exploration and demos
+├── Landmark_Classification_Project_Report.pdf      # Written project report
+├── LICENSE & README.md                             # MIT License and documentation
+├── requirements.txt & pytest.ini                   # Dependencies and test configuration
+├── mean_and_std.pt                                 # Cached dataset normalization stats
+├── src/                                            # Core package (data.py, model.py, train.py, transfer.py, predictor.py, helpers.py)
+├── heroku_app/                                     # Deployable "Landmark Snap" app (app.ipynb, requirements.txt, Procfile, checkpoints/)
+└── static_images/                                  # Icons and sample images
 ```
 
 ---
@@ -361,7 +346,7 @@ A more complete discussion is in the [full project report](#-full-project-report
 
 A comprehensive written report — Executive Summary, Problem Statement, Dataset, Solution Statement, Architecture, Experiment Tracking Systems, Stand-Outs, Landmark Snap Deployment, Conclusion, Value Statement, Limitations, Direction of Future Research, and References — is available at:
 
-📘 [`Landmark_Classification_Project_Report.pdf`](./Landmark_Classification_Project_Report.pdf)
+[Landmark Classification Report](./Landmark_Classification_Project_Report.pdf)
 
 ---
 
